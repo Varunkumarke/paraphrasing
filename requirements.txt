@@ -1,0 +1,11 @@
+flask
+flask-cors
+flask-bcrypt
+flask-jwt-extended
+pymongo
+python-dotenv
+requests
+torch
+transformers
+accelerate
+sentencepiece
